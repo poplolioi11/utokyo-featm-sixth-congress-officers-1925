@@ -1,0 +1,41 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "極東熱帶醫學會第六囘總會役員名簿（ABC順；1925，三宅文庫557） / Officers Directory of the Sixth Congress of the Far Eastern Association of Tropical Medicine (1925) — Medical Library, The University of Tokyo",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "The Officers Directory of the Sixth Congress of the Far Eastern Association of Tropical Medicine, dated 1925 (Taisho 14), is a Japanese printed administrative roster held by the Medical Library, The University of Tokyo (Miyake Collection, 557). The directory identifies committee officers, concurrent appointments, assignments, professional affiliations and historical addresses. Its institutional and regional groupings document the administrative organization of the congress, supporting research on Japanese medical history, medical societies, professional networks and the history of international medical meetings.\n\nAll 24 official 4127 × 3363 canvases are transcribed, including 41 printed numbered pages, cover, imprint and legible collection marks. The edition preserves 368 printed person rows (not a count of unique individuals). Source-linked JSON separates four observed roster fields; diplomatic and reading-order TXT, TEI P5, annotation TSV, citation and documentation preserve historical kanji, kana, English headings, concurrent appointments, ditto marks, blanks and uncertainty. Independent AI-assisted source-only readings were adjudicated against all leaves; the edition has not undergone human double collation, expert review or accuracy measurement.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "Japanese Medical History",
+    "醫學學會",
+    "Medical Societies",
+    "國際醫學會議",
+    "Medical Conferences",
+    "醫療專業",
+    "Medical Profession",
+    "專業網絡",
+    "Professional Networks",
+    "組織史",
+    "Institutional History",
+    "歷史地理",
+    "Historical Geography",
+    "大正時代",
+    "Taisho Period",
+    "東京",
+    "Tokyo",
+    "數位人文",
+    "Digital Humanities"
+  ],
+  "doi": "10.5281/zenodo.25133807",
+  "url": "https://doi.org/10.5281/zenodo.25133807"
+}
